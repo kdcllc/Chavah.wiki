@@ -1,6 +1,7 @@
 Welcome to the Chavah wiki!
 
 ##Adding upstream repository
+[Syncing a fork](https://help.github.com/articles/syncing-a-fork/)
 ```
 git remote -v
 git remote add upstream https://github.com/JudahGabriel/Chavah.git
