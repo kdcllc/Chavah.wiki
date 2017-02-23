@@ -5,4 +5,4 @@
 
 #Windows setup requires
 Distribution of Python 
-Winpython (just works) or Anaconda (more complex)
+[Winpython](http://winpython.github.io/) (just works) or [Anaconda](https://store.continuum.io/cshop/anaconda/) (more complex)
